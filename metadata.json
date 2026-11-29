@@ -1,0 +1,8 @@
+{
+  "name": "Remix zanpaktu 3D",
+  "description": "Generate AAA-quality, PBR-textured 3D car models with separate door components, available for download in GLB and FBX formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
